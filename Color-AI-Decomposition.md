@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/xXNghiJ.png)
 
-[MiniMap](https://atlas.mindmup.com/2020/09/22c84460f62e11ea96bbf782563c910f/using_ai_to_colorize_film/index.html)
+[MindMap](https://atlas.mindmup.com/2020/09/22c84460f62e11ea96bbf782563c910f/using_ai_to_colorize_film/index.html)
 
 # Color AI Outline
 ## User Experience
