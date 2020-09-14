@@ -1,3 +1,1 @@
-Minimap
-
-# Title
+ 
