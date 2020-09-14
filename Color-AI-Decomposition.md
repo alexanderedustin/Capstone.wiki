@@ -2,6 +2,8 @@
 
 [MindMap](https://atlas.mindmup.com/2020/09/22c84460f62e11ea96bbf782563c910f/using_ai_to_colorize_film/index.html)
 
+Color represents the expected complexity of each topic with GREEN < YELLOW < RED in terms of complexity
+
 # Color AI Outline
 ## User Experience
 ### Web Page
