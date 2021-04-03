@@ -28,6 +28,6 @@
 * Have my paper finalized
 1. Create a Rough Outline for Chapter Four - **COMPLETED**
 2. Create a Rough Draft for Chapter Four
-3. Create a Rough Outline for Chapter Five
+3. Create a Rough Outline for Chapter Five - **COMPLETED**
 2. Create a Rough Draft for Chapter Five
 5. Create a Final Paper
