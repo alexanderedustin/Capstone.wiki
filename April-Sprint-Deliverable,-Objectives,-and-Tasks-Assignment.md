@@ -10,7 +10,7 @@
 **Discrete Tasks**
 
 * Fully have my code finalized on Google Colab
-> TEMP
+** TEMP
 
 * By the end of March, I will have completed my capstone paper as well as have completed my presentation for the capstone project.
 * During the time between the start of April and my presentation in April, I will fine-tune my project so that I know it is functional and ready to present.
