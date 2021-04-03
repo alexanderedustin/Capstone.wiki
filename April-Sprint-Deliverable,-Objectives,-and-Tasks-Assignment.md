@@ -5,6 +5,7 @@
 * A fully functioning algorithm for my neural network
 * Have some way to demo my neural network
 * Have a completed paper detailing my work behind my neural network
+
 **Discrete Tasks**
 
 * By the end of February, I will have completed my neural network, and have added the ability to feed my neural network black and white film that it can colorize,
