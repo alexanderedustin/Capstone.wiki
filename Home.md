@@ -6,3 +6,5 @@
 
 [Click to go to References](https://github.com/alexanderedustin/Capstone/wiki/References)
 
+[Click to go to File Upload Site](https://sites.google.com/mymail.champlain.edu/coloraization/home)
+
